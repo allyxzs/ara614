@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="28" fill="#2b1d12"/>
+  <rect x="26" y="52" width="104" height="104" rx="16" fill="#5c4214" stroke="#c9a24d" stroke-width="4"/>
+  <rect x="44" y="66" width="68" height="30" rx="5" fill="#f7f0dd"/>
+  <text x="78" y="87" font-family="monospace" font-size="15" font-weight="bold" fill="#3a2a18" text-anchor="middle">R$</text>
+  <g fill="#e8d9ae" stroke="#2e2008" stroke-width="2">
+    <circle cx="52" cy="116" r="10"/><circle cx="78" cy="116" r="10"/><circle cx="104" cy="116" r="10"/>
+    <circle cx="52" cy="140" r="10"/><circle cx="78" cy="140" r="10"/><circle cx="104" cy="140" r="10"/>
+  </g>
+  <path d="M118 52 L162 42 L162 132 L150 124 L138 132 L126 124 L118 130 Z" fill="#fdfaf0" stroke="#b9a678" stroke-width="2"/>
+  <g stroke="#8a7a52" stroke-width="3">
+    <line x1="126" y1="62" x2="154" y2="58"/><line x1="126" y1="78" x2="154" y2="74"/>
+    <line x1="126" y1="94" x2="154" y2="90"/>
+  </g>
+  <line x1="126" y1="110" x2="154" y2="106" stroke="#b03a2e" stroke-width="4"/>
+</svg>

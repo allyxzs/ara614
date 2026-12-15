@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#f7f0dd"/>
+<text x="36" y="42" font-family="monospace" font-size="21" fill="#3a2a18">ARA 614 · Faturas Automáticas — fita da registradora</text>
+<text x="36" y="66" font-family="monospace" font-size="13" fill="#6b5636">referência 2026-12-15 · 8 faturas · total R$ 13.535,00</text>
+<text x="36" y="112" font-family="monospace" font-size="14" fill="#3a2a18">Recebido</text>
+<rect x="160" y="96" width="430" height="24" fill="#2e7d4f"/>
+<text x="598" y="112" font-family="monospace" font-size="14" fill="#3a2a18">R$ 6.360,00</text>
+<text x="36" y="160" font-family="monospace" font-size="14" fill="#3a2a18">A vencer</text>
+<rect x="160" y="144" width="260" height="24" fill="#c99700"/>
+<text x="428" y="160" font-family="monospace" font-size="14" fill="#3a2a18">R$ 3.850,00</text>
+<text x="36" y="208" font-family="monospace" font-size="14" fill="#3a2a18">Vence hoje</text>
+<rect x="160" y="192" width="57" height="24" fill="#d2691e"/>
+<text x="225" y="208" font-family="monospace" font-size="14" fill="#3a2a18">R$ 845,00</text>
+<text x="36" y="256" font-family="monospace" font-size="14" fill="#3a2a18">Vencidas</text>
+<rect x="160" y="240" width="168" height="24" fill="#b03a2e"/>
+<text x="336" y="256" font-family="monospace" font-size="14" fill="#3a2a18">R$ 2.480,00</text>
+<text x="36" y="304" font-family="monospace" font-size="14" fill="#3a2a18">Encargos</text>
+<rect x="160" y="288" width="4" height="24" fill="#5b4a8a"/>
+<text x="172" y="304" font-family="monospace" font-size="14" fill="#3a2a18">R$ 59,50</text>
+<text x="36" y="344" font-family="monospace" font-size="12" fill="#6b5636">simulação local com dados de exemplo · nenhum envio real</text>
+</svg>
