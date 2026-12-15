@@ -1,0 +1,9 @@
+fatura,cliente,emissao,vencimento,valor_centavos,status,pagamento,email,cartao_final
+F-1001,Padaria Trigo Real,2026-11-20,2026-12-05,150000,aberta,,contato@padaria.example,1234
+F-1002,Clínica Vitta,2026-11-25,2026-12-10,320000,paga,2026-12-09,financeiro@vitta.example,9876
+F-1003,Oficina do Zé,2026-12-01,2026-12-15,84500,aberta,,ze@oficina.example,4321
+F-1004,Loja Horizonte,2026-12-05,2026-12-20,210000,aberta,,loja@horizonte.example,1111
+F-1005,Studio Prisma,2026-11-10,2026-11-30,98000,aberta,,ola@prisma.example,2222
+F-1006,Café Aroma,2026-12-02,2026-12-12,56000,paga,2026-12-12,cafe@aroma.example,3333
+F-1007,Escola Girassol,2026-12-08,2026-12-22,175000,aberta,,secretaria@girassol.example,4444
+F-1008,Transportes Vale,2026-11-28,2026-12-08,260000,paga,2026-12-07,financeiro@vale.example,5555
